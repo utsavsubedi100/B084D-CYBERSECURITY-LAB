@@ -41,7 +41,6 @@ Kali Linux, curl, John the Ripper, pdf2john, rockyou wordlist, ExifTool, pdftote
 ## Files in this repo
 
 - `W4-PM-FINAL_Report_Utsav_Subedi.docx` — full report with methodology, evidence, and remediation steps
-- `screenshots/` — supporting evidence images
 
 ## Disclaimer
 
